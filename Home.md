@@ -15,3 +15,5 @@ In this step-by-step tutorial, you will:
 * use Grove connectors to add a light and motion sensor
 * use the Electric Imp IDE to stream collected data to a cloud visualization service (https://www.initialstate.com)
 * turn that information into your personal dashboard that you can access on your laptop or mobile device
+
+[Part 1: Equipment >>](Part-1.-Equipment)
