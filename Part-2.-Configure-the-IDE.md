@@ -24,4 +24,4 @@ At first this language might look familiar, but it's actually Electric Imp's own
 
 Now to actually read from some sensors!
 
-[<< Part 2: Connecting To WiFi](Part-2.-Connecting-To-WiFi) - [Part 3: Adding Sensors >>](Part-3.-Adding-Sensors)
+[<< Part 2: Connecting To WiFi](Part-2.-Connecting-To-WiFi) - [Part 3: Adding Grove Sensors >>](Part-3.-Adding-Grove-Sensors)
