@@ -1,5 +1,7 @@
 You really don't need much to get started:
 
+![impexplorerkit](https://cloud.githubusercontent.com/assets/10930201/22386143/5d15d158-e49b-11e6-86be-8764814441ce.JPG)
+
 * [**ImpExplorer Kit**](https://www.amazon.com/Electric-Imp-impExplorer-Kit/dp/B01N47J61L/ref=sr_1_1?s=electronics&ie=UTF8&qid=1483982701&sr=1-1&keywords=electric+imp) (comes with USB cable)
 
 * [**Grove light sensor**](https://www.seeedstudio.com/Grove-Light-Sensor-p-746.html) - this is the one I used, but I noticed it's out of stock. [This one](https://www.seeedstudio.com/Grove-Digital-Light-Sensor-p-1281.html) is actually a better sensor - you'd just need to change the light sensor input from ANALOG_IN to DIGITAL_IN in the device code.
