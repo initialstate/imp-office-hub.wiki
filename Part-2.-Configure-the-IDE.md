@@ -2,7 +2,7 @@ Back on the Electric Imp IDE page you should see that a new device has shown up 
 
 Click the "Create New Model" button at the top of the toolbar, make sure your new device is checked, and enter the name you'd like to give your Imp. "Models" are really applications, while "devices" are the physical hardware. I created a new model "Test". I also changed my device's name from that long string to "Explorer" by clicking the Settings wheel to the right of it's name.
 
-[PICTURE]
+<img width="100%" src="https://cloud.githubusercontent.com/assets/10930201/22386380/63596736-e49c-11e6-827c-8b592a2c82dc.png">
 
 You can read more about Electric Imp Models and Devices [here](https://electricimp.com/docs/ideuserguide/).
 
