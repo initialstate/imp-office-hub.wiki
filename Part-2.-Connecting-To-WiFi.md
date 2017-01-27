@@ -5,9 +5,9 @@ We tell the Imp what wireless network to connect to and what credentials to use 
 You'll see a screen that says "Connect a device:" and shows nearby WiFi networks. Select the one you want to connect to (and be sure to enter the password if it has one).
 
 Now set your phone down and turn your attention back to the Imp - insert the Imp card into the breakout board like so:
-
-![impexplorerboard](https://cloud.githubusercontent.com/assets/10930201/22386293/1511046c-e49c-11e6-83df-fc6b751b967e.JPG)
-
+<p align="center">
+<img src="https://cloud.githubusercontent.com/assets/10930201/22386293/1511046c-e49c-11e6-83df-fc6b751b967e.JPG" width="70%">
+</p>
 Plug in the USB end of your miniUSB-to-USB cord to a power source - either your laptop or a USB wall adapter - and plug the other end into the ImpExplorer. _While the Imp is flashing red or green select "Send BlinkUp" and place your phone face down over the Imp card._ 
 <p align="center">
 <img width="200" src="https://cloud.githubusercontent.com/assets/10930201/12435545/c7b34b06-bed3-11e5-86c6-080b6fc9c0e5.png" />
