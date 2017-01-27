@@ -6,4 +6,6 @@ You really don't need much to get started:
 
 * [**Grove PIR motion sensor**](https://www.seeedstudio.com/Grove-PIR-Motion-Sensor-p-802.html)
 
+> Note: The ImpExplorer can also run on 3 AA batteries!
+
 [<< Introduction](Home) - [Part 2: Setting up the Imp >>](Part-2.-Setting-up-the-Imp)
