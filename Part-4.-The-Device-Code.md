@@ -2,7 +2,7 @@ Alright, now that we've gotten the hang of streaming, we're ready to stream real
 
 First, copy the [impExplorerDevice.nut](https://github.com/initialstate/imp-office-hub/blob/master/impExplorerDevice.nut) file to your Device code window:
 <p align="center">
-<img width="300" src="https://cloud.githubusercontent.com/assets/10930201/12519140/9527d086-c102-11e5-9c14-dcb8c4063741.png"></p>
+<img width="300" src="https://cloud.githubusercontent.com/assets/10930201/22485019/8ddcede0-e7c9-11e6-86c6-023b2c64446b.png"></p>
 
 ```squirrel
 #require "HTS221.class.nut:1.0.0"
