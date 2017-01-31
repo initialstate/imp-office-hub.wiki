@@ -1,6 +1,6 @@
 Now copy the [impExplorerAgent.nut](https://github.com/initialstate/imp-office-hub/blob/master/impExplorerAgent.nut) file into your Agent code window:
 <p align="center">
-<img width="300" src="https://cloud.githubusercontent.com/assets/10930201/12519164/c7afe80e-c102-11e5-9336-6803c7ac51e6.png">
+<img width="300" src="https://cloud.githubusercontent.com/assets/10930201/22485138/0e4a1520-e7ca-11e6-9b7a-507474a5bea7.png">
 </p>
 ```squirrel
 #require "InitialState.class.nut:1.0.0"
