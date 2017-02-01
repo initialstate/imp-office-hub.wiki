@@ -1,9 +1,16 @@
 Go to [Initial State](https://www.initialstate.com/app) and check out your new bucket entitled ":smiling_imp: impExplorer Office Hub".
 
-The script is designed to send sensor readings every *sleepTime* (120 seconds or 2 minutes in this case), _or_ whenever motion is detected. It'll be a little bit before you have a lot of data to look at, but here's an example of my dashboard after 2 weeks:
+The script is designed to send sensor readings every *sleepTime* (120 seconds or 2 minutes in this case), _or_ whenever motion is detected. It takes readings every 10 seconds, but doesn't send them until it's time or there's motion. It'll be a little bit before you have a lot of data to look at, but here's an example of my dashboard after 2 weeks:
+
 ![impexplorerdashboard](https://cloud.githubusercontent.com/assets/10930201/22519517/2682b29e-e876-11e6-8ba1-17963f5c88e4.png)
 
-Pretty neat, huh? Well another cool thing about the Electric Imp is that during those 5 minutes it actually puts itself to sleep to conserve power! It's also very good at handling the WiFi connection. 
+Pretty neat, huh?
+
+You'll notice in the Agent code that I stream "lights on" or "lights off" based on the light level. I determined the cutoff number by observing the light sensors measurements over a few days. The line graph made it pretty obvious:
+
+<img width="100%" alt="impexplorerlight" src="https://cloud.githubusercontent.com/assets/10930201/22525113/98fa4e8a-e88b-11e6-835c-13f7e3e256d8.png">
+
+I also converted the temperature reading from Celsius to Fahrenheit using Initial State's [real-time expressions](http://support.initialstate.com/knowledgebase/articles/1093618-real-time-expressions-unit-conversion).
 
 And don't forget - with the Electric Imp IDE you can change your device's code on the fly, even if it's at home and you're at work!
 
