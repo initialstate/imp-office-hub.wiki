@@ -1,6 +1,6 @@
 Alright, now that we've gotten the hang of streaming, we're ready to stream real data!
 
-First, copy the [impExplorerDevice.nut](https://github.com/initialstate/imp-office-hub/blob/master/impExplorerDevice.nut) file to your Device code window:
+First, copy the [impExplorerDevice.nut](https://github.com/initialstate/imp-office-hub/blob/master/impExplorerDevice.nut) file to your Device code window (create a new model if you don't want to overwrite your Hello World example):
 <p align="center">
 <img width="300" src="https://cloud.githubusercontent.com/assets/10930201/22485019/8ddcede0-e7c9-11e6-86c6-023b2c64446b.png"></p>
 
