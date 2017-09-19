@@ -2,7 +2,9 @@ Now copy the [impExplorerAgent.nut](https://github.com/initialstate/imp-office-h
 <p align="center">
 <img width="300" src="https://cloud.githubusercontent.com/assets/10930201/22485138/0e4a1520-e7ca-11e6-9b7a-507474a5bea7.png">
 </p>
+
 ```squirrel
+
 #require "InitialState.class.nut:1.0.0"
 
 // Initialize your Initial State bucket
