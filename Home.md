@@ -15,7 +15,7 @@ In this step-by-step tutorial, you will:
 * connect your Imp-powered breakout board to a local WiFi network
 * use onboard sensors to measure temperature, humidity, and pressure
 * use Grove connectors to add a light and motion sensor
-* use the Electric Imp IDE to stream collected data to a cloud visualization service (https://www.initialstate.com)
+* use the Electric Imp IDE to stream collected data to a cloud visualization service [(https://www.initialstate.com)](https://www.initialstate.com/?utm_source=github&utm_medium=article&utm_campaign=%5BS%5D%20-%20%5BTut%5D%20-%20Imp%20Office%20Hub%20-%20%5BSU%5D%20-%20Initial%20State%20webpage)
 * turn that information into your personal dashboard that you can access on your laptop or mobile device
 
 [Part 1: Equipment >>](Part-1.-Equipment)
