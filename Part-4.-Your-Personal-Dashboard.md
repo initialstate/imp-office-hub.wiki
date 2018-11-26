@@ -1,4 +1,4 @@
-Go to [Initial State](https://www.initialstate.com/app) and check out your new bucket entitled ":smiling_imp: impExplorer Office Hub".
+Go to [Initial State](https://www.initialstate.com/?utm_source=github&utm_medium=article&utm_campaign=%5BS%5D%20-%20%5BTut%5D%20-%20Imp%20Office%20Hub%20-%20%5BSU%5D%20-%20Initial%20State%20webpage) and check out your new bucket entitled ":smiling_imp: impExplorer Office Hub".
 
 The script is designed to send sensor readings every *sleepTime* (120 seconds or 2 minutes in this case), _or_ whenever motion is detected. It takes readings every 10 seconds, but doesn't send them until it's time or there's motion. It'll be a little bit before you have a lot of data to look at, but here's an example of my dashboard after 2 weeks:
 
@@ -10,7 +10,7 @@ You'll notice in the Agent code that I stream "lights on" or "lights off" based 
 
 <img width="100%" alt="impexplorerlight" src="https://cloud.githubusercontent.com/assets/10930201/22525113/98fa4e8a-e88b-11e6-835c-13f7e3e256d8.png">
 
-I also converted the temperature reading from Celsius to Fahrenheit using Initial State's [real-time expressions](http://support.initialstate.com/knowledgebase/articles/1093618-real-time-expressions-unit-conversion).
+I also converted the temperature reading from Celsius to Fahrenheit using Initial State's [real-time expressions](https://support.initialstate.com/hc/en-us/articles/360002999932-Introduction-to-Real-Time-Expressions?utm_source=github&utm_medium=article&utm_campaign=%5BS%5D%20-%20%5BTut%5D%20-%20Imp%20Office%20Hub%20-%20%5BFUS%5D%20-%20Expression%20Support).
 
 And don't forget - with the Electric Imp IDE you can change your device's code on the fly, even if it's at home and you're at work!
 
